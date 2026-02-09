@@ -1,0 +1,44 @@
+@primary: #FFE7DB;
+@theme: bright;
+
+.card-shadow(@intensity: 0.1){
+    box-shadow: 0 4px 12px rgba(0, 0, 0, @intensity);
+    
+    &:hover {
+    box-shadow: 0 8px 20px rgba(0, 0, 0, @intensity + 0.1);
+  }
+}
+
+.card{
+    .card-shadow(0.15);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    overflow: hidden;
+    box-sizing: border-box;
+    border-radius: 25px;
+    background-color: @primary;
+    margin: 20px;
+    width: 20vw;
+    min-height: 45vh;
+}
+
+.card{
+    &--title{
+        font-size: 20px;
+        color: #462012;
+        padding: 0 0 10px 0;
+    }
+
+    &--description{
+        font-size: 16px;
+        color: #7b412c;
+        padding:0 10px 15px 10px;
+    }
+
+    &--img{
+        width: 20vw;
+        padding: 0px 0px 5px 0px;
+    }
+}
+
